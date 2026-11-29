@@ -1,5 +1,10 @@
-# 👋 Olá, eu sou o Gustavo Frias
+# Hey, I'm Gustavo! 🪐🌱🧩
 
-🌱 Estudante de computação que gosta de aprender, testar e criar. Motivado por desafios e novos projetos.
+Estudante de Ciência da Computação na UNESP e curioso por natureza.
 
----
+Gosto de entender como as coisas funcionam, explorar novas tecnologias
+e transformar ideias em código.
+
+Por aqui você encontrará projetos, experimentos e ideias que saíram do papel.
+
+*Learning by building.*
